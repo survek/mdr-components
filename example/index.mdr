@@ -1,0 +1,26 @@
+```mdr
+import (
+    ui "github.com/survek/mdr-components"
+    release "github.com/survek/mdr-components/release"
+)
+```
+
+# mdr-components example
+
+This doc uses the library from the folder above (see `mdr.mod`), so a change
+to a component shows up here at once.
+
+<ui.Stat label="Deploys" value="14" delta="+3" />
+
+<ui.Stat label="p95 latency" value="182 ms" delta="-12%" up_is_good={false} />
+
+<ui.Bar title="Build time" unit="s">
+
+| Branch | Seconds |
+| ------ | ------- |
+| main   | 42      |
+| pr-91  | 31      |
+
+</ui.Bar>
+
+<release.Release version="1.0.0" date="2026-12-22" revenue_cents={129900} previous_cents={99900} />
