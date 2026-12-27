@@ -3,4 +3,5 @@
 // real address.
 module github.com/survek/mdr-components
 
+sdk 0.1
 mdr 0.1
