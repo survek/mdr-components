@@ -10,8 +10,8 @@ In a single `.mdr` file, with the version on the import line:
 ````mdr
 ```mdr
 import (
-    ui "github.com/survek/mdr-components@v0.1.0"
-    release "github.com/survek/mdr-components/release@v0.1.0"
+    ui "github.com/survek/mdr-components@v0.1.1"
+    release "github.com/survek/mdr-components/release@v0.1.1"
 )
 ```
 
@@ -38,7 +38,7 @@ mdr test                     # builds every package and renders every doc
 ## Release
 
 ```sh
-git tag v0.1.0 && git push origin v0.1.0
+git tag v0.1.1 && git push origin v0.1.1
 ```
 
 Never move or delete a pushed tag: the checksum server has recorded its hash,
